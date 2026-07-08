@@ -1,0 +1,7 @@
+services:
+  absa-demo:
+    build: .
+    container_name: absa_demo
+    ports:
+      - "8000:8000"
+    restart: unless-stopped

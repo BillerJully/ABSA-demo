@@ -1,0 +1,19 @@
+[project]
+name = "absa-demo-backend"
+version = "0.1.0"
+description = "Demo API for billerjully/BERT-absa-rest-reviews-ate (aspect term extraction)"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.30",
+    "transformers>=4.44",
+    "torch>=2.4",
+]
+
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu", marker = "sys_platform == 'linux'" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
